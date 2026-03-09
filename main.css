@@ -631,6 +631,7 @@ optgroup {
 .main-projects-bar .up {
   display: flex;
   gap: 5px;
+  align-items: center;
 }
 .main-projects-bar .up .right i {
   position: absolute;
