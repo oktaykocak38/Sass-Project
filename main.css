@@ -465,7 +465,6 @@ optgroup {
   display: flex;
   align-items: center;
   gap: 15px;
-  text-decoration: none;
 }
 @media (max-width: 600px) {
   .header-links {
@@ -476,6 +475,7 @@ optgroup {
   color: #fff;
   font-family: "Maven Pro", sans-serif;
   font-size: 15px;
+  text-decoration: none;
 }
 .header-rightlink {
   margin-left: auto;
