@@ -147,6 +147,9 @@
         display: flex;
         gap: 5px;
         align-items: center;
+        a{
+          text-decoration: none;
+        }
      
         .right {
           i {

@@ -633,6 +633,9 @@ optgroup {
   gap: 5px;
   align-items: center;
 }
+.main-projects-bar .up a {
+  text-decoration: none;
+}
 .main-projects-bar .up .right i {
   position: absolute;
   right: 10px;
